@@ -10,3 +10,8 @@ $ sudo apt-get install texlive-latex-base
 $ sudo apt-get install texlive-lang-portuguese
 ```
 
+### Instale a extensão extras do Tex Live
+```bash
+$ sudo apt-get install texlive-latex-extra 
+```
+
